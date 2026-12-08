@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.venv/
+__pycache__/
+backend/workspace/
+/Changes.md
+/docs/INTERVIEW_NOTES.md
